@@ -1,0 +1,20 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Honk:MORF@15&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+:root {
+    --font-destaque: "Honk", system-ui;
+    --font-normal: "Audiowide", sans-serif;
+    --font-padrão: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(to right, black, orange);
+}
